@@ -2,6 +2,9 @@
 ### Progetto di Informatica
 ---
 ## Briefing
+### General:
+- Il Clan dei pirati protagonisti rappresenta noi tre. Uno dei pirati della ciurma è il capitano Undici.
+
 ### Iuri: 
 - I clan posseggono isole e bisogna ottenere le isole per sbloccare il tesoro finale (o simili).
 - Gli attacchi si possono migliorare con armi specifiche per ogni slot.
