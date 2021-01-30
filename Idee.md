@@ -1,8 +1,5 @@
-# Men who sold the world 
-### Progetto di Informatica
----
-## Briefing
-### General:
+# Briefing
+### Generali:
 - Il Clan dei pirati protagonisti rappresenta noi tre. Uno dei pirati della ciurma è il capitano Undici.
 
 ### Iuri: 
@@ -36,7 +33,7 @@
 - Caccia (taglie sui nemici), fase di ricerca per individuare l’obiettivo, strategia di combattimento e assalto finale
 - Sistema del Karma le tue azioni influenzano la tua reputazione sulle isole.
 - Survival. Quando assalti delle navi puoi ottenere dei viveri che servono a mantenere in vita il tuo equipaggio, dunque nonostante combattere- eccessivamente può rovinare la tua reputazione a volte per la sopravvivenza sei obbligato a farlo. 
-ci possono essere tre personaggi protagonisti, ogni personaggio ha un obiettivo differente. (Es. uno vuole diventare il re dei pirati, uno vuole uccidere un mostro marino e poi bo)
+- ci possono essere tre personaggi protagonisti, ogni personaggio ha un obiettivo differente. (Es. uno vuole diventare il re dei pirati, uno vuole uccidere un mostro marino e poi bo)
 - [Darkest Dungeon]
 - [The Phantom Pain]
 - [Xcom, Into the Breach]
@@ -49,16 +46,15 @@ ci possono essere tre personaggi protagonisti, ogni personaggio ha un obiettivo 
 - [Bloodlines VTM]
 - Sabaku no maiku
 - In molti giochi gli incontri casuali sono qualcosa che alla lunga infastidiscono, ma potrebbe essere carino modificare la probabilità di incontrare un determinato tipo di nemico. Per esempio con un determinato oggetto aumentano le probabilità di trovare un particolare mostro che da una particolare ricompensa.
-[Dark Souls]
-[Celeste]
-Nel gioco ci possono essere i “Diritti dei Pirati” se li violi commetti crimini di guerra.
-L’importante non è la meta finale ma come l'hai raggiunta. (Es. in Undertale ci sono le tre run diverse possibili dove soltanto una ti porta al vero finale)
-Vorrei dare importanza alla nave. La nave è un po’ come una casa. Può essere in qualche modo (personalizzata?)
-Le tue azioni possono modificare il destino delle isole. Per esempio decidi di ridurre in schiavitù una città, oppure dai libertà a una città modificando così le loro sorti.
-Ci deve essere un personaggio che si chiama Irene :>
+- [Dark Souls]
+- [Celeste]
+- Nel gioco ci possono essere i “Diritti dei Pirati” se li violi commetti crimini di guerra.
+- L’importante non è la meta finale ma come l'hai raggiunta. (Es. in Undertale ci sono le tre run diverse possibili dove soltanto una ti porta al vero finale)
+- Vorrei dare importanza alla nave. La nave è un po’ come una casa. Può essere in qualche modo (personalizzata?)
+- Le tue azioni possono modificare il destino delle isole. Per esempio decidi di ridurre in schiavitù una città, oppure dai libertà a una città modificando così le loro sorti.
+- Ci deve essere un personaggio che si chiama Irene :> (prassi)
 
-
-
+## Consegne
 - Rappresentare graficamente la struttura del progetto con uno schema o UML
 - Iniziare a creare le Classi descritte in modo da ottenere gli oggetti da implementare nelle interfacce.
 - Creazione degli oggetti base Clan - Nemici - Mare - Isola e le relative associazioni/composizioni
