@@ -1,4 +1,4 @@
-# Briefing
+## Briefing
 ### Generali:
 - Il Clan dei pirati protagonisti rappresenta noi tre. Uno dei pirati della ciurma è il capitano Undici.
 
